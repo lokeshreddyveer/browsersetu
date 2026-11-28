@@ -265,7 +265,7 @@ targets:
         Release:
           CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
           # The Developer ID profile for com.browsersetu.mac (with iCloud key-value storage), installed in Xcode's profile folder. Set on this target only: the framework targets do not accept profiles.
-          PROVISIONING_PROFILE_SPECIFIER: Browser Setu Mac DevID
+          PROVISIONING_PROFILE_SPECIFIER: Browser Setu Mac DevID r2
   BrowserSetuMacShare:
     type: app-extension
     platform: macOS
