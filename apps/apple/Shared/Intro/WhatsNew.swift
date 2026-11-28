@@ -34,9 +34,10 @@ enum AppRelease {
 
 /// The same text goes into docs/releases/<version>-build-<n>.md and the GitHub release notes.
 enum WhatsNewContent {
-    static let title = "What's new in Browser Setu 0.4.3"
+    static let title = "What's new in Browser Setu 0.4.4"
     struct Item: Identifiable, Equatable { let symbol: String; let heading: String; let text: String; var id: String { heading } }
     static let items: [Item] = [
+        Item(symbol: "arrow.down.circle.fill", heading: "Video tools install again", text: "The optional video download and media processing tools could fail to install in 0.4.3 because the hosted package no longer matched the app. 0.4.4 points at a freshly signed and notarized package, so Settings > Media installs it again."),
         Item(symbol: "rectangle.3.group", heading: "Four new layouts", text: "Hybrid keeps a full toolbar over the page with your tabs in a sidebar. Canvas is just the page, with the address on ⌘L and your tabs on ⇧⌘A. Research Desk puts two pages side by side. Workspace Deck lists every workspace first. They are grouped with the others under Everyday, Organized, Immersive and Productivity."),
         Item(symbol: "folder", heading: "Tab groups in every tab strip", text: "Groups now show inline in Classic, Minimal and One Row, with colour, collapse and drag in and out, as they do in the sidebar."),
         Item(symbol: "sidebar.left", heading: "A calmer sidebar", text: "Workspaces, search and Essentials stay in place while your pinned tabs, open tabs and groups scroll together. Essentials take at most two rows. Floating's sidebar also opens from the keyboard."),

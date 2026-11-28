@@ -14,7 +14,7 @@ Changes made by the publisher to the upstream release package (yt-dlp_macos.zip,
   1. Architecture: the upstream universal (x86_64 + arm64) programs were thinned with lipo to arm64 only. Nothing was recompiled and no source was changed.
   2. Python.framework layout: upstream's archive carries plain copies where a macOS framework expects links (Versions/Current, Python, Resources). The standard links were restored so the framework can be signed.
   3. Code signing: every Mach-O file was re-signed with a Developer ID certificate (Team X4MH29QNRS) with the hardened runtime, replacing upstream's ad-hoc signature. The result is the package yt-dlp-2026.10.26-arm64.zip,
-     27,310,492 bytes, sha256 b82fec9f012524ac2504c45e24b449cf7a86185c3d6abd2d49932843a818c3d9; Apple notarization submission 6f4291e4-012c-43b8-ba4f-140a98bb59c2 (status Accepted) is for exactly this zip.
+     27,318,567 bytes, sha256 e95465684dd38ee19f99bdd19ab2f684c0e725895a586f08d2d8a323236ca9d8; Apple notarization submission a4dc0fd4-ec5b-43d9-8c11-e0ffc8f5a201 (status Accepted) is for exactly this zip.
   These are the only differences between this zip and the upstream release asset.
 
 Corresponding source

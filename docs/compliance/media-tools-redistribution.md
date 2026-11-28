@@ -6,7 +6,7 @@ Status date: 2026-11-10. This file records what has been verified, what is prepa
 
 | Program | Package / file | Size | SHA-256 | Notarization |
 |---|---|---|---|---|
-| yt-dlp 2026.10.26 | `yt-dlp-2026.10.26-arm64.zip` | 27,310,492 B | `b82fec9f012524ac…a818c3d9` | Apple submission `6f4291e4-012c-43b8-ba4f-140a98bb59c2`, Accepted, for exactly this zip |
+| yt-dlp 2026.10.26 | `yt-dlp-2026.10.26-arm64.zip` | 27,318,567 B | `e95465684dd38ee1…236ca9d8` | Apple submission `a4dc0fd4-ec5b-43d9-8c11-e0ffc8f5a201`, Accepted, for exactly this zip |
 | ffmpeg + ffprobe 9.0.2 | `ffmpeg-9.0.2-arm64.zip` | 3,446,550 B | `dcd62a353d3dd957…3ed9c1` | Apple submission `e51f49e6-1d2e-4e8b-bc31-baae5f7b37f9`, Accepted, for exactly this zip |
 | LAME 3.100 | `Contents/Frameworks/libmp3lame.dylib` (built by this project) | | | covered by the app's notarization |
 | setu-jsc 1.0.0 (our own code) | `Contents/Helpers/setu-jsc` | 103,728 B | in `BundledJSProvider.json` | covered by the app's notarization |

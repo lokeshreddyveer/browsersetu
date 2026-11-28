@@ -96,6 +96,10 @@ Settings › Media, where they are called the **Video download tool** and the **
 
 ## What's new
 
+### New in 0.4.4
+
+- **Video tools install again.** The optional video download and media processing tools failed to install in 0.4.3 because the hosted package no longer matched the app; 0.4.4 points at a new, freshly notarized package.
+
 ### New in 0.4.3
 
 - **Four new layouts.** Hybrid, Canvas, Research Desk and Workspace Deck, grouped with the others under Everyday, Organized, Immersive and Productivity.

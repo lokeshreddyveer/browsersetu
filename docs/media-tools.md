@@ -126,6 +126,10 @@ BS_LIVE=1 BS_APP=<built app> BS_DENO=<deno binary> python3 -I -m unittest discov
 ```
 It must find `SetuJSC … (external)`, report solving with Browser Setu's helper, and list the same format IDs as Deno. `test_js_chain.py` (decoy plugins, environment, process-group kill) and `test_js_helper.py` (hostile scripts, limits, the sandbox of the running helper; `BS_JSC_HELPER=<app>/Contents/Helpers/setu-jsc` tests the shipped binary) run against the built app too.
 
+## Hosted package revisions
+
+A hosted release is never overwritten. The first yt-dlp 2026.10.26 asset (`media-tools-yt-dlp-2026.10.26`) was replaced after Browser Setu 0.4.3 had pinned its digest, so 0.4.3 could not install it (2026-11-28). The rebuilt, re-notarized package is hosted at `media-tools-yt-dlp-2026.10.26-r2` and `HOSTED_REVISION` in `scripts/media_tools_cache.py` points manifests there. A future rebuild of the same tool version gets the next suffix.
+
 ## Hosting (not done)
 
 Nothing is hosted. When authorized: upload each cached `package.zip` as an immutable GitHub release asset (`media-tools-<tool>-<version>`), verify the hosted file's SHA-256 equals the manifest's, then pass the URL to `media_tools_cache.py manifest --hosted-url` and run the check with `--hosted-verified`. Never use a mutable `latest` URL.

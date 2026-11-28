@@ -316,6 +316,9 @@ def cmd_store(a):
 # ---------- manifests ----------
 
 HOSTED_BASE = "https://github.com/lokeshreddyveer/browsersetu/releases/download"
+# A hosted release is never overwritten: if a package has to be rebuilt for the same tool version (the first yt-dlp 2026.10.26 asset was replaced after the app pinned it, so no app could install it),
+# it goes into a NEW release tag with this suffix and the manifests point there.
+HOSTED_REVISION = {"yt-dlp": "-r2"}
 
 
 def hosted_file(tool, version, arch):
@@ -324,7 +327,8 @@ def hosted_file(tool, version, arch):
 
 def hosted_url(tool, version, arch):
     """Where a tool's package is hosted: one immutable release per tool and version, one zip per architecture."""
-    return f"{HOSTED_BASE}/media-tools-{tool}-{version}/{hosted_file(tool, version, arch)}"
+    revision = HOSTED_REVISION.get(tool, "")
+    return f"{HOSTED_BASE}/media-tools-{tool}-{version}{revision}/{hosted_file(tool, version, arch)}"
 
 
 def fetch(url):

@@ -462,7 +462,7 @@ class HostedPackageTests(Base):
     """The packages are uploaded separately: the asset has its hosted name, and the bytes at the address must be the verified package."""
     def test_hosted_address_scheme(self):
         self.assertEqual(C.hosted_url("ffmpeg", "9.0.2", "arm64"), HOSTED_FFMPEG)
-        self.assertEqual(C.hosted_url("yt-dlp", "2026.10.26", "arm64"), "https://github.com/lokeshreddyveer/browsersetu/releases/download/media-tools-yt-dlp-2026.10.26/yt-dlp-2026.10.26-arm64.zip")
+        self.assertEqual(C.hosted_url("yt-dlp", "2026.10.26", "arm64"), "https://github.com/lokeshreddyveer/browsersetu/releases/download/media-tools-yt-dlp-2026.10.26-r2/yt-dlp-2026.10.26-arm64.zip")
 
     def test_the_manifest_command_gives_the_hosted_address_only_when_asked(self):
         entry = self.store()
