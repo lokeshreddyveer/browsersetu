@@ -3,6 +3,24 @@
   <channel>
     <title>Browser Setu</title>
     <item>
+      <title>Browser Setu 0.4.4</title>
+      <pubDate>Sat, 28 Nov 2026 20:59:25 -0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[## What&#x27;s new
+- **Video tools install again.** In 0.4.3, installing the optional video download tool (Settings &gt; Media, or the Setup step) failed with &quot;The downloaded file is not the expected size&quot;, because the hosted package had been replaced after the app pinned it. 0.4.4 pins a new, freshly signed and Apple-notarized package, hosted under its own release so it cannot be replaced.
+
+## Updates
+- This release carries a new update-signing key. Installed copies accept it because the app is signed by the same Developer ID as before.
+
+## Optional downloads and licences
+- yt-dlp 2026.10.26 (Apple silicon) is hosted at `media-tools-yt-dlp-2026.10.26-r2`; ffmpeg/ffprobe 9.0.2 is unchanged at `media-tools-ffmpeg-9.0.2`.
+- Complete corresponding source for the open-source components, with SHA-256 list and notices: https://github.com/lokeshreddyveer/browsersetu/releases/tag/sources-0.4.1-build24
+- MP3 encoding in the app uses LAME 3.100 (LGPL-2.1), a separate library you can replace. Source requests: https://github.com/lokeshreddyveer/browsersetu/issues]]></description>
+      <enclosure url="https://github.com/lokeshreddyveer/browsersetu/releases/download/v0.4.4/BrowserSetu-0.4.4.dmg" type="application/octet-stream" sparkle:edSignature="o0+BeypPqEhvaX5xRKprcWQd/EIMr1dwP24yKjfpDLsDpXLB72Wkg0jIQ06Z75qxlVgnJNnlJJ3JGONu3B43DQ==" length="35902724"/>
+    </item>
+    <item>
       <title>Browser Setu 0.4.3</title>
       <pubDate>Fri, 13 Nov 2026 17:15:39 -0000</pubDate>
       <sparkle:version>26</sparkle:version>
@@ -277,5 +295,5 @@ Mac: notarized, stapled DMG (replaces the build 10 file on the same release). iP
       <description><![CDATA[First public release. A native WebKit browser for macOS with a Rust core: tabs, sidebar layouts, workspaces, content blocking, per-site privacy, saved passwords in your Keychain, web extensions, research collections, developer tools, and automatic updates. Early release: see docs/capabilities.md for what has been checked and what has not.]]></description>
       <enclosure url="https://github.com/lokeshreddyveer/browsersetu/releases/download/v0.2.0/BrowserSetu-0.2.0.dmg" type="application/octet-stream" sparkle:edSignature="grmp8aD3U/KjtKeEkUcI3ESkfohsFjkds81VYV6rBzRGW6/JUxDLtcQ1hg178QCZEWXFRCB4AwrzLHSqGC2VCw==" length="14528271"/>
     </item>
-                                    </channel>
+                                      </channel>
 </rss>
